@@ -1,0 +1,1524 @@
+[
+  {
+    "id": 1,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a hand holding a flashlight"
+  },
+  {
+    "id": 3,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a man"
+  },
+  {
+    "id": 5,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a insect"
+  },
+  {
+    "id": 6,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a person holding a flashlight in a bathroom"
+  },
+  {
+    "id": 7,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection",
+      "translucent"
+    ],
+    "fg_object": "a drinking glass on a metal tray"
+  },
+  {
+    "id": 9,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a man brushing his teeth"
+  },
+  {
+    "id": 10,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cat on a bathroom counter"
+  },
+  {
+    "id": 11,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a cat on a tiled floor"
+  },
+  {
+    "id": 13,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a kettle on a tiled floor"
+  },
+  {
+    "id": 16,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a vehicle in a warehouse"
+  },
+  {
+    "id": 17,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a mug beside a laptop"
+  },
+  {
+    "id": 18,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "an electric kettle on a counter"
+  },
+  {
+    "id": 19,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam"
+    ],
+    "fg_object": "a metal drain grate in a cobbled street"
+  },
+  {
+    "id": 20,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cooking pot beside a sink"
+  },
+  {
+    "id": 21,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "a bare foot stepping at the shoreline"
+  },
+  {
+    "id": 22,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam"
+    ],
+    "fg_object": "a small object over a map"
+  },
+  {
+    "id": 23,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "translucent"
+    ],
+    "fg_object": "a faceted sphere over a map"
+  },
+  {
+    "id": 25,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection",
+      "translucent"
+    ],
+    "fg_object": "a shallow rectangular container on a kitchen counter"
+  },
+  {
+    "id": 26,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a ring-shaped object on a dark pedestal"
+  },
+  {
+    "id": 27,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a dog on a glossy pedestal"
+  },
+  {
+    "id": 28,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a bottle lying on a picnic blanket"
+  },
+  {
+    "id": 29,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a person's legs and boots"
+  },
+  {
+    "id": 32,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a cross-country skier"
+  },
+  {
+    "id": 33,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "a person walking through a forest puddle"
+  },
+  {
+    "id": 35,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a triangular metronome in front of a piano"
+  },
+  {
+    "id": 36,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "moving animals on a shag rug"
+  },
+  {
+    "id": 37,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection",
+      "translucent"
+    ],
+    "fg_object": "two wine glasses on a picnic table"
+  },
+  {
+    "id": 38,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a teacup and saucer in front of a mirror"
+  },
+  {
+    "id": 41,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a vehicle on a desert road"
+  },
+  {
+    "id": 43,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a cyclist's helmet light"
+  },
+  {
+    "id": 44,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a potted plant by a window"
+  },
+  {
+    "id": 45,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a dog in a snowy forest"
+  },
+  {
+    "id": 46,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a person walking down a wet street"
+  },
+  {
+    "id": 47,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a person carrying an umbrella on a wet street"
+  },
+  {
+    "id": 48,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "objects moving through a swimming pool"
+  },
+  {
+    "id": 49,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a bandana tied to a wire fence"
+  },
+  {
+    "id": 50,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person on a sand dune"
+  },
+  {
+    "id": 52,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "wall hooks and hanging towels on glossy blue tiles"
+  },
+  {
+    "id": 53,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a sign attached to a brick wall"
+  },
+  {
+    "id": 54,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a small lamp beside a covered table"
+  },
+  {
+    "id": 55,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a person walking beside a parked car"
+  },
+  {
+    "id": 56,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a framed picture on a striped wall"
+  },
+  {
+    "id": 58,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cat lying on a dressing table"
+  },
+  {
+    "id": 59,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a ball on a glossy hall floor"
+  },
+  {
+    "id": 61,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a motorcycle beside a puddle"
+  },
+  {
+    "id": 62,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a four-legged animal in a field"
+  },
+  {
+    "id": 64,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a cat on a bed"
+  },
+  {
+    "id": 65,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "a small target on a frozen lake"
+  },
+  {
+    "id": 66,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a mug on a wooden deck"
+  },
+  {
+    "id": 67,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a person in a hallway"
+  },
+  {
+    "id": 68,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a container on a wooden tabletop"
+  },
+  {
+    "id": 69,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a lit Christmas tree next to a television"
+  },
+  {
+    "id": 70,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a street lamp on a wet street"
+  },
+  {
+    "id": 71,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "watercraft on a lake"
+  },
+  {
+    "id": 72,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "a small moving object in a pond"
+  },
+  {
+    "id": 73,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a skateboarder in a sunlit alley"
+  },
+  {
+    "id": 74,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a small wheeled vehicle on a glossy warehouse floor"
+  },
+  {
+    "id": 76,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a woman in an office hallway"
+  },
+  {
+    "id": 77,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a cyclist ahead on a forest trail"
+  },
+  {
+    "id": 78,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a car on a desert road"
+  },
+  {
+    "id": 82,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a triangular glass prism"
+  },
+  {
+    "id": 83,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small cylindrical container lying on asphalt"
+  },
+  {
+    "id": 84,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a drinking glass by a window"
+  },
+  {
+    "id": 85,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "two small watercraft near a beach"
+  },
+  {
+    "id": 86,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "light_source"
+    ],
+    "fg_object": "a car driving down a wet city street"
+  },
+  {
+    "id": 87,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a vehicle driving through a desert canyon"
+  },
+  {
+    "id": 88,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a small jet-shaped aircraft flying through a canyon"
+  },
+  {
+    "id": 89,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a speedboat"
+  },
+  {
+    "id": 92,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "an animal moving through tall grass"
+  },
+  {
+    "id": 94,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a vehicle in a dusty warehouse"
+  },
+  {
+    "id": 96,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a hand holding a lit candle"
+  },
+  {
+    "id": 97,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a hand and a drinking glass at a dining table"
+  },
+  {
+    "id": 98,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a person walking past a painting"
+  },
+  {
+    "id": 100,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a glass vessel on a kitchen counter"
+  },
+  {
+    "id": 102,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a person walking past a shop window"
+  },
+  {
+    "id": 103,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "reflection"
+    ],
+    "fg_object": "a transparent rectangular container beside a sink"
+  },
+  {
+    "id": 110,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam",
+      "reflection"
+    ],
+    "fg_object": "a smoking stick on an ashtray"
+  },
+  {
+    "id": 111,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a small decorative ornament in front of a patterned panel"
+  },
+  {
+    "id": 112,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a glass ashtray in front of a reflective screen"
+  },
+  {
+    "id": 113,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a lit candle in front of a round mirror"
+  },
+  {
+    "id": 114,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a small handheld light aimed across the floor"
+  },
+  {
+    "id": 115,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "light_source"
+    ],
+    "fg_object": "a round mirror leaning against a sofa"
+  },
+  {
+    "id": 116,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a toy crab on the floor"
+  },
+  {
+    "id": 117,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cat beside a floor mirror"
+  },
+  {
+    "id": 118,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a small ball rolling down a hallway"
+  },
+  {
+    "id": 119,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a small blue ball at the end of a hallway"
+  },
+  {
+    "id": 120,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a cat partially visible at the edge of a hallway frame"
+  },
+  {
+    "id": 121,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "an electric kitchen appliance with a power cord"
+  },
+  {
+    "id": 122,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a cat and a small ball in a hallway"
+  },
+  {
+    "id": 123,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a hand holding a bottle by the stove"
+  },
+  {
+    "id": 124,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent"
+    ],
+    "fg_object": "clear patterned glassware in front of a black bottle"
+  },
+  {
+    "id": 125,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a patterned drinking glass on a glossy table"
+  },
+  {
+    "id": 126,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "two drinking glasses on a glossy table"
+  },
+  {
+    "id": 127,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "translucent"
+    ],
+    "fg_object": "a water bottle next to a mirror"
+  },
+  {
+    "id": 128,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a person operating a toilet lid"
+  },
+  {
+    "id": 129,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a small bottle on a bedside table"
+  },
+  {
+    "id": 130,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam",
+      "shadow"
+    ],
+    "fg_object": "a steaming bowl with a spoon"
+  },
+  {
+    "id": 131,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a car on a cobblestone street"
+  },
+  {
+    "id": 132,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a lit pillar candle"
+  },
+  {
+    "id": 133,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a person holding a light at the shoreline"
+  },
+  {
+    "id": 134,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam"
+    ],
+    "fg_object": "a small smoking object on a floor"
+  },
+  {
+    "id": 135,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a bedside lamp"
+  },
+  {
+    "id": 136,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a car with headlights in a parking garage"
+  },
+  {
+    "id": 137,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam"
+    ],
+    "fg_object": "a steaming cup on a kitchen table"
+  },
+  {
+    "id": 138,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a stained-glass panel"
+  },
+  {
+    "id": 139,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a luggage cart in a hotel corridor"
+  },
+  {
+    "id": 140,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a horse standing by a fence"
+  },
+  {
+    "id": 141,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a hand holding a bottle over a bowl"
+  },
+  {
+    "id": 142,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam",
+      "causal"
+    ],
+    "fg_object": "a small grill beside a picnic basket"
+  },
+  {
+    "id": 143,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a vehicle on a desert road"
+  },
+  {
+    "id": 150,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a hand entering beside a window"
+  },
+  {
+    "id": 151,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent"
+    ],
+    "fg_object": "clear dishes beside a laptop on a conference table"
+  },
+  {
+    "id": 152,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small object crossing a table in front of a screen"
+  },
+  {
+    "id": 157,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a drinking glass held beside a laptop"
+  },
+  {
+    "id": 158,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a round glass vessel held over a conference table"
+  },
+  {
+    "id": 160,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent"
+    ],
+    "fg_object": "a hand holding a glass carafe in front of a projection screen"
+  },
+  {
+    "id": 161,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a ball on a rug"
+  },
+  {
+    "id": 162,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a ball beside a glass bowl"
+  },
+  {
+    "id": 163,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small bottle on a patterned rug"
+  },
+  {
+    "id": 164,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a hand entering in front of a laptop"
+  },
+  {
+    "id": 165,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a transparent container in front of a digital clock"
+  },
+  {
+    "id": 168,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a drinking glass on a glossy table"
+  },
+  {
+    "id": 169,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a teapot pouring into a mug"
+  },
+  {
+    "id": 170,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal",
+      "translucent"
+    ],
+    "fg_object": "a teapot pouring into a glass cup"
+  },
+  {
+    "id": 171,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a lit floor lamp"
+  },
+  {
+    "id": 172,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cat beside a small round mirror"
+  },
+  {
+    "id": 173,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "burning material on foil"
+  },
+  {
+    "id": 174,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a lit star-shaped candle in front of foil"
+  },
+  {
+    "id": 175,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a small red object beside a round floor mirror"
+  },
+  {
+    "id": 176,
+    "type": "after_effect",
+    "after_effect_type": [
+      "translucent",
+      "shadow"
+    ],
+    "fg_object": "a small glass pitcher on a patterned rug"
+  },
+  {
+    "id": 177,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a cat beside a doorway"
+  },
+  {
+    "id": 178,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small object crossing a meeting table"
+  },
+  {
+    "id": 180,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a striped object beside the bathroom sink"
+  },
+  {
+    "id": 181,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a traffic cone next to a white van"
+  },
+  {
+    "id": 182,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a person walking beside a white car"
+  },
+  {
+    "id": 183,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a pole moving near a door"
+  },
+  {
+    "id": 184,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a pole beside a door with hanging keys"
+  },
+  {
+    "id": 185,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking on cobblestones at night"
+  },
+  {
+    "id": 186,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking on cobblestones at night"
+  },
+  {
+    "id": 187,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking on cobblestones at night"
+  },
+  {
+    "id": 188,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a car in a parking garage"
+  },
+  {
+    "id": 189,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a car in a parking garage"
+  },
+  {
+    "id": 190,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a car in a parking garage"
+  },
+  {
+    "id": 191,
+    "type": "after_effect",
+    "after_effect_type": [
+      "causal"
+    ],
+    "fg_object": "a hand on a bathroom faucet"
+  },
+  {
+    "id": 192,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a pole beside a door with hanging keys"
+  },
+  {
+    "id": 300,
+    "type": "after_effect",
+    "after_effect_type": [
+      "steam",
+      "reflection"
+    ],
+    "fg_object": "a smoking stick in an ashtray"
+  },
+  {
+    "id": 301,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a small handheld light in front of a mirror"
+  },
+  {
+    "id": 302,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a toy crab on a floor"
+  },
+  {
+    "id": 303,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a cat beside a floor mirror"
+  },
+  {
+    "id": 304,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "an electric kitchen appliance with a power cord"
+  },
+  {
+    "id": 305,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "causal"
+    ],
+    "fg_object": "a teapot pouring into a mug"
+  },
+  {
+    "id": 306,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "burning material on foil"
+  },
+  {
+    "id": 307,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source",
+      "reflection"
+    ],
+    "fg_object": "a lit star-shaped candle in front of foil"
+  },
+  {
+    "id": 308,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a traffic cone beside a white van"
+  },
+  {
+    "id": 309,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a person walking past a white car"
+  },
+  {
+    "id": 310,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking across cobblestones at night"
+  },
+  {
+    "id": 311,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "reflection"
+    ],
+    "fg_object": "a car in a parking garage"
+  },
+  {
+    "id": 312,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person beside cleaning tools"
+  },
+  {
+    "id": 313,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small hanging rectangular object in an exhibition hall"
+  },
+  {
+    "id": 314,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking along a path near a lawn"
+  },
+  {
+    "id": 315,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small bird flying over grass"
+  },
+  {
+    "id": 316,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person moving a wheeled bin"
+  },
+  {
+    "id": 317,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a car with headlights shining on a wall"
+  },
+  {
+    "id": 318,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a bottle on a patterned rug"
+  },
+  {
+    "id": 2000,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person beside cleaning tools"
+  },
+  {
+    "id": 2001,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking through an exhibition"
+  },
+  {
+    "id": 2003,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "causal"
+    ],
+    "fg_object": "a person using a sink"
+  },
+  {
+    "id": 2004,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a hand held under a chrome faucet"
+  },
+  {
+    "id": 2005,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small hanging rectangular object in an exhibition hall"
+  },
+  {
+    "id": 2007,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a small bird flying over grass"
+  },
+  {
+    "id": 2009,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person moving a wheeled bin"
+  },
+  {
+    "id": 2010,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a bottle in a mirrored elevator"
+  },
+  {
+    "id": 2011,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a shallow container beside a wall on a glossy floor"
+  },
+  {
+    "id": 2014,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection",
+      "shadow"
+    ],
+    "fg_object": "a foreground vehicle beside a parked white van"
+  },
+  {
+    "id": 2015,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking in front of a car's headlights"
+  },
+  {
+    "id": 2016,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a car with headlights shining on a wall"
+  },
+  {
+    "id": 2018,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow"
+    ],
+    "fg_object": "a person walking on a lit path"
+  },
+  {
+    "id": 2019,
+    "type": "after_effect",
+    "after_effect_type": [
+      "light_source"
+    ],
+    "fg_object": "a car with its lights on at dusk"
+  },
+  {
+    "id": 2020,
+    "type": "after_effect",
+    "after_effect_type": [
+      "shadow",
+      "light_source"
+    ],
+    "fg_object": "a person standing in a garden at dusk"
+  },
+  {
+    "id": 2021,
+    "type": "after_effect",
+    "after_effect_type": [
+      "reflection"
+    ],
+    "fg_object": "a small object on a mirrored elevator floor"
+  }
+]
