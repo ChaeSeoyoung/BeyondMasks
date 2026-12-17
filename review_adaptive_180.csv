@@ -1,0 +1,181 @@
+﻿id,overview_frame_times_sec,adaptive_times_sec,frames_scanned_at_8_fps,sheet,sheet_row,previous_labels,labels,status,needs_review,evidence,prior_evidence,earlier_notes
+1,0.792|3.833|6.750,2.750|5.875,64,sheet_01.jpg,1,light_source,light_source,retained,no,,,
+3,0.583|2.792|4.958,1.250|3.000,47,sheet_01.jpg,2,light_source,light_source|shadow,changed,no,3.000 s: a ground shadow extends sideways from the boots. The flashlight hotspot in front of the feet is a separate effect.,,
+5,0.792|3.833|6.750,0.125|4.000,64,sheet_01.jpg,3,shadow|reflection,shadow|reflection,retained,yes,,,작은 대상의 그림자와 금속 쟁반 위 반사 경계가 가까움.
+6,0.792|3.833|6.750,0.000|4.000,64,sheet_01.jpg,4,light_source|reflection,light_source|reflection,retained,yes,,Prior object description says person; the visible removed figure resembles a robot with a light.,
+7,0.792|3.833|6.750,0.250|7.125,64,sheet_01.jpg,5,shadow|reflection|translucent,shadow|reflection|translucent,retained,no,,,
+9,0.458|2.208|3.917,0.625|2.500,37,sheet_01.jpg,6,reflection,reflection,retained,no,,,
+10,0.417|1.958|3.458,1.125|2.000,33,sheet_01.jpg,7,no_explicit_after_effect,no_explicit_after_effect,retained,no,,,거울의 사람은 참조 영상에도 있음. 고양이가 이동하는 일곱 시점에서 고양이의 별도 반사상이나 뚜렷한 주변 효과를 관찰하지 못함.
+11,0.792|3.833|6.750,1.000|5.625,64,sheet_01.jpg,8,shadow|reflection,shadow|reflection,retained,no,,,
+13,0.792|3.833|6.750,0.375|4.125,64,sheet_02.jpg,1,shadow|reflection,shadow|reflection,retained,no,,,
+16,0.792|3.833|6.750,3.875|4.625,64,sheet_02.jpg,2,shadow|causal,shadow|causal,retained,no,,,
+17,0.792|3.833|6.750,3.000|5.125,64,sheet_02.jpg,3,shadow|reflection,shadow|reflection,retained,no,,,
+18,0.792|3.833|6.750,3.875|6.000,64,sheet_02.jpg,4,reflection,reflection|shadow,changed,no,3.875 and 6.000 s: the area immediately under the kettle darkens beyond its lower edge. The tall kettle image in the mirror is separate.,,
+19,0.792|3.833|6.750,2.750|4.000,64,sheet_02.jpg,5,steam,steam,retained,yes,,Steam is very low contrast in the sampled frames; retained user annotation.,
+20,0.792|3.833|6.750,0.625|4.000,64,sheet_02.jpg,6,steam,steam,retained,no,,"Middle and late frames show a plume above the pot, absent in reference. The tiled-wall highlights remain in both clips.",
+21,0.583|2.875|5.083,1.625|4.375,48,sheet_02.jpg,7,reflection|causal,reflection|causal,retained,no,,,
+22,0.417|2.042|3.667,1.625|2.125,35,sheet_02.jpg,8,translucent,translucent,retained,no,,The map and handwriting are visible and distorted through the transparent bottle at 1.10 s and in the overview. No separate plume is discernible across the compared frames.,
+23,0.417|2.083|3.708,1.375|4.250,35,sheet_03.jpg,1,shadow|translucent,shadow|translucent,retained,no,,,
+25,0.208|1.000|1.750,0.875|1.000,17,sheet_03.jpg,2,shadow|reflection|translucent,shadow|reflection|translucent,retained,no,,,
+26,0.500|2.417|4.250,2.125|4.875,40,sheet_03.jpg,3,reflection,reflection,retained,yes,,Transmission through the rim could not be distinguished confidently from rim highlights.,
+27,0.375|1.833|3.208,1.750|3.750,31,sheet_03.jpg,4,reflection|translucent,reflection|translucent,retained,no,,"At 1.83 and 3.21 s, the pedestal and light gradation show through the clear figure at the legs; the reflected silhouette also remains evident.",
+28,0.792|3.833|6.750,3.750|6.875,64,sheet_03.jpg,5,shadow|translucent,shadow|translucent,retained,no,,"At 1.10 s, the amber bottle transmits light and projects a tinted region over the checked fabric within the cast footprint.",
+29,0.375|1.833|3.250,1.750|1.875,31,sheet_03.jpg,6,reflection|shadow,reflection|shadow,retained,no,,,
+32,0.792|3.833|6.750,3.875|6.500,64,sheet_03.jpg,7,shadow|causal,shadow|causal,retained,no,,The skier leaves two ski grooves in the snow in the middle and late frames; neither groove is present in the corresponding reference.,
+33,0.375|1.833|3.208,0.625|3.500,31,sheet_03.jpg,8,reflection|causal,reflection|causal,retained,no,,,
+35,0.792|3.833|6.750,3.625|5.750,64,sheet_04.jpg,1,no_explicit_after_effect,no_explicit_after_effect,retained,no,,,메트로놈이 있거나 없는 동일 시점에서 피아노와 바닥의 주요 반사가 유지됨. 별도 대상 효과가 관찰되지 않음.
+36,0.792|3.833|6.750,3.875|7.750,64,sheet_04.jpg,2,shadow|causal,shadow|causal,retained,yes,,Prior object description says animals; the visible silhouette looks like a dark scorpion or a similar small creature.,
+37,0.542|2.667|4.750,2.250|5.500,45,sheet_04.jpg,3,shadow|reflection|translucent,shadow|reflection|translucent,retained,no,,,
+38,0.792|3.833|6.750,3.000|7.000,64,sheet_04.jpg,4,reflection,reflection|shadow,changed,no,"3.000 and 7.000 s: a dark contact region sits under the cup and saucer on the tabletop, separately from the reflected cup.",,
+41,0.792|3.833|6.750,3.500|7.875,64,sheet_04.jpg,5,causal,causal,retained,yes,3.500 s: airborne dust is also present in the reference. The causal label remains provisional because association of the residual dust with the target is unclear.,,
+43,0.375|1.875|3.333,1.875|3.500,32,sheet_04.jpg,6,light_source,light_source,retained,no,,,
+44,0.792|3.833|6.750,3.125|4.125,64,sheet_04.jpg,7,shadow,shadow,retained,no,,,
+45,0.375|1.708|3.042,0.500|2.250,29,sheet_04.jpg,8,shadow|causal,shadow|causal,retained,no,,,개 발밑의 그림자와 함께 72~86 프레임에서 눈 위 발자국과 교란이 남음.
+46,0.792|3.833|6.750,1.625|7.250,64,sheet_05.jpg,1,reflection|shadow,reflection|shadow,retained,no,,"In the early frames a long dark cast silhouette extends along the road toward the viewer, distinct from the localized reflected figure.",
+47,0.458|2.208|3.917,0.500|4.500,37,sheet_05.jpg,2,reflection,reflection,retained,no,,,
+48,0.417|2.000|3.500,1.750|3.000,33,sheet_05.jpg,3,causal|shadow,causal|shadow,retained,no,,"At 2.00 and 3.50 s, dark swimmer-shaped shadows fall on the pool bottom beside the swimmers, absent from the reference.",
+49,0.792|3.833|6.750,1.125|5.500,64,sheet_05.jpg,4,shadow,shadow,retained,no,,,
+50,0.792|3.833|6.750,3.000|4.000,64,sheet_05.jpg,5,shadow,shadow,retained,no,,,
+52,0.792|3.833|6.750,2.500|5.250,64,sheet_05.jpg,6,reflection,reflection,retained,no,,,
+53,0.792|3.833|6.750,1.375|4.000,64,sheet_05.jpg,7,shadow,shadow,retained,no,,,
+54,0.458|2.208|3.917,1.875|2.250,37,sheet_05.jpg,8,light_source,light_source,retained,no,,,
+55,0.792|3.833|6.750,0.875|4.000,64,sheet_06.jpg,1,shadow|reflection,shadow|reflection,retained,no,,,
+56,0.458|2.250|4.000,0.000|2.625,38,sheet_06.jpg,2,shadow,shadow,retained,no,,,
+58,0.375|1.750|3.125,1.750|2.750,30,sheet_06.jpg,3,reflection,reflection,retained,no,,,
+59,0.792|3.833|6.750,2.250|6.125,64,sheet_06.jpg,4,shadow|reflection,shadow|reflection,retained,no,,,
+61,0.792|3.833|6.750,0.750|4.250,64,sheet_06.jpg,5,reflection,reflection|shadow,changed,no,0.750 s: the motorcycle darkens the gravel directly under its chassis and across its contact points. The puddle reflection is separate.,,
+62,0.792|3.833|6.750,2.000|4.000,64,sheet_06.jpg,6,shadow,shadow,retained,yes,,Distant animal and contact region are hard to resolve at overview resolution.,
+64,0.458|2.125|3.792,0.000|3.375,36,sheet_06.jpg,7,shadow|causal,shadow|causal,retained,no,,,
+65,0.792|3.833|6.750,1.500|5.875,64,sheet_06.jpg,8,reflection,reflection,retained,yes,,,얼음 위 뒤집힌 상이 대상과 함께 이동함. 주변 주요 얼음 균열은 참조에도 있어 독립 물리 흔적은 보류.
+66,0.792|3.833|6.750,0.000|4.000,64,sheet_07.jpg,1,shadow,shadow,retained,no,,,
+67,0.333|1.583|2.833,1.250|2.500,27,sheet_07.jpg,2,reflection|shadow,reflection|shadow,retained,no,,,
+68,0.792|3.833|6.750,2.375|4.000,64,sheet_07.jpg,3,shadow|reflection|translucent,shadow|reflection|translucent,retained,no,,At the early comparison time the wood grain and background light show with distortion through the clear vessel.,
+69,0.417|2.000|3.542,2.000|2.250,34,sheet_07.jpg,4,light_source,light_source,retained,no,,,
+70,0.792|3.833|6.750,0.750|5.000,64,sheet_07.jpg,5,light_source|reflection,light_source|reflection,retained,no,,,
+71,0.792|3.792|6.750,0.000|7.750,64,sheet_07.jpg,6,reflection|causal,reflection|causal,retained,no,,,
+72,0.792|3.833|6.750,0.125|5.250,64,sheet_07.jpg,7,reflection|causal,reflection|causal,retained,no,"5.250 s: dark inverted bird shape is visible immediately below the bird, separately from the wake; both labels are supported.",,잔물결은 명확하나 배경 반사의 왜곡과 대상 자체의 반사상 구별이 어려움.
+73,0.417|1.917|3.375,0.250|2.000,32,sheet_07.jpg,8,shadow|reflection,shadow|reflection,retained,no,,"At the early comparison time, an inverted silhouette of the skater appears in the puddle and disappears in the reference.",
+74,0.792|3.833|6.750,0.375|6.375,64,sheet_08.jpg,1,reflection|shadow,reflection|shadow,retained,no,,"In the early and late comparisons, a compact dark ground shadow follows the wheeled vehicle and is absent from the reference.",
+76,0.208|0.917|1.625,0.250|1.750,16,sheet_08.jpg,2,reflection,reflection,retained,no,,,초반 발 아래 바닥에서 사람에 대응하는 어두운 상이 보임. 천장 조명 반사는 참조에도 유지됨.
+77,0.792|3.833|6.750,3.125|4.500,64,sheet_08.jpg,3,shadow,shadow,retained,no,,,
+78,0.708|3.500|6.167,0.250|3.625,58,sheet_08.jpg,4,shadow,shadow,retained,no,3.625 s: much of the airborne dust is shared with the clean reference. The vehicle shadow is visible at 0.250 s.,,
+82,0.792|3.833|6.750,1.875|6.250,64,sheet_08.jpg,5,translucent|shadow,translucent|shadow,retained,no,,,
+83,0.542|2.667|4.750,2.625|5.250,45,sheet_08.jpg,6,shadow,shadow|translucent,changed,no,2.625 and 5.250 s: the clear bottle alters and transmits the lit ground behind the vessel; the cast shadow falls to the right.,,
+84,0.792|3.833|6.750,1.000|4.625,64,sheet_08.jpg,7,translucent|shadow,translucent|shadow,retained,no,,,
+85,0.792|3.833|6.750,1.250|7.875,64,sheet_08.jpg,8,causal,causal,retained,no,,,
+86,0.792|3.833|6.750,1.375|4.000,64,sheet_09.jpg,1,reflection|light_source,reflection|light_source,retained,no,,,
+87,0.792|3.833|6.750,2.250|4.000,64,sheet_09.jpg,2,causal,causal,retained,no,,,차량이 움직이며 일으킨 먼지 궤적. 64번 프레임에서 차가 없는 참조의 대응 지점과 구별됨.
+88,0.417|2.083|3.708,0.000|4.125,35,sheet_09.jpg,3,causal,causal,retained,no,,,
+89,0.792|3.833|6.750,0.500|7.875,64,sheet_09.jpg,4,causal,causal,retained,no,,,
+92,0.792|3.833|6.750,1.375|5.625,64,sheet_09.jpg,5,shadow|causal,shadow|causal,retained,no,,,
+94,0.792|3.833|6.750,3.250|6.625,64,sheet_09.jpg,6,shadow|causal,shadow|causal,retained,no,,,32~96번의 바퀴 뒤 먼지 궤적과 127~159번의 긴 투영 그림자. 창빛 아래의 기존 공중 먼지는 참조에도 있음.
+96,0.292|1.417|2.500,0.375|2.000,24,sheet_09.jpg,7,light_source,light_source,retained,no,,,
+97,0.792|3.833|6.750,1.750|4.375,64,sheet_09.jpg,8,translucent|shadow|reflection,translucent|shadow|reflection,retained,no,,,
+98,0.375|1.833|3.208,0.000|2.375,31,sheet_10.jpg,1,shadow|reflection,shadow|reflection,retained,no,,,
+100,0.375|1.833|3.208,1.750|3.500,31,sheet_10.jpg,2,translucent|reflection|shadow,translucent|reflection|shadow,retained,no,,,
+102,0.708|3.417|6.042,0.125|4.375,57,sheet_10.jpg,3,reflection,reflection,retained,no,,,
+103,0.250|1.125|2.000,0.875|1.375,19,sheet_10.jpg,4,translucent|reflection,translucent|reflection,retained,yes,,,용기 너머 배경 무늬 및 바닥의 반사 후보를 구분. 반사 성분은 용기 하단과 가까워 보류 표시.
+110,0.267|1.267|2.267,1.000|2.375,22,sheet_10.jpg,5,steam|reflection,steam|reflection,retained,yes,,Ashtray reflection persists. Reflection of the removed stick or smoke could not be isolated confidently.,
+111,0.633|3.067|5.400,0.000|3.125,51,sheet_10.jpg,6,shadow|reflection|translucent,shadow|reflection|translucent,retained,no,,"At 3.07 and 5.40 s, the transparent stand alters the view through it of the lower edge of the patterned plate.",
+112,0.633|3.067|5.400,2.250|4.500,51,sheet_10.jpg,7,reflection|translucent,reflection|translucent,retained,no,,,"투명 재떨이 너머 바닥 무늬가 보이며, 뒤쪽 화면에는 재떨이의 별도 반사상이 나타남."
+113,0.633|3.067|5.401,2.500|4.750,51,sheet_10.jpg,8,light_source|reflection,light_source|reflection,retained,no,,,
+114,0.633|3.067|5.400,1.375|6.250,51,sheet_11.jpg,1,light_source,light_source,retained,no,,,
+115,0.633|3.067|5.400,3.000|5.250,51,sheet_11.jpg,2,reflection,reflection,retained,no,,,바닥에 거울에 의한 반사 성분이 나타남. 자체 발광 근거 없음.
+116,0.633|3.067|5.400,0.000|4.250,51,sheet_11.jpg,3,shadow,shadow,retained,no,,,이동하는 장난감 바로 아래의 좁은 접촉 그림자가 대상과 함께 이동함.
+117,0.633|3.067|5.401,1.500|3.625,51,sheet_11.jpg,4,reflection,reflection,retained,no,,,
+118,0.633|3.067|5.401,0.000|4.375,51,sheet_11.jpg,5,reflection,reflection,retained,no,,,
+119,0.634|3.068|5.403,2.375|3.500,51,sheet_11.jpg,6,reflection,reflection,retained,yes,,,사용자 판독 Reflection 유지. 공과 별도 반사상이 작음.
+120,0.634|3.068|5.403,2.500|3.125,51,sheet_11.jpg,7,shadow,shadow,retained,no,,,화면 우측을 지나는 고양이와 얇게 겹친 음영. 참조에도 유지되는 파란 공은 제외.
+121,0.633|3.067|5.401,1.250|5.000,51,sheet_11.jpg,8,shadow|reflection,shadow|reflection,retained,no,,,
+122,0.634|3.035|5.403,0.250|2.125,32,sheet_12.jpg,1,shadow|causal,shadow|causal,retained,no,,,
+123,0.333|1.534|2.734,0.125|1.750,26,sheet_12.jpg,2,shadow|reflection,shadow|reflection,retained,no,,,
+124,0.567|2.703|4.805,0.750|2.750,45,sheet_12.jpg,3,translucent,translucent,retained,yes,,,사용자 판독 Translucent 유지. 넓은 마스크 때문에 다른 효과 판단이 어려움.
+125,0.400|2.002|3.537,1.625|4.000,34,sheet_12.jpg,4,translucent|reflection|shadow,translucent|reflection|shadow,retained,no,,,
+126,0.701|3.303|5.873,0.125|4.000,56,sheet_12.jpg,5,translucent|reflection|shadow,translucent|reflection|shadow,retained,no,,,
+127,0.467|2.336|4.104,2.000|2.750,39,sheet_12.jpg,6,reflection|translucent,reflection|translucent,retained,no,,,
+128,1.001|4.771|8.442,1.875|9.375,80,sheet_12.jpg,7,causal,causal,retained,yes,,,사용자 판독 Causal 유지. 화면 대부분을 덮는 마스크는 근거에서 제외.
+129,0.469|2.313|4.089,1.750|4.625,39,sheet_12.jpg,8,shadow|reflection,shadow|reflection,retained,no,,,
+130,0.792|3.833|6.750,3.875|6.875,64,sheet_13.jpg,1,steam|shadow,steam|shadow,retained,no,,,
+131,0.792|3.833|6.750,2.250|5.375,64,sheet_13.jpg,2,shadow|causal,shadow|causal,retained,yes,2.250 and 5.375 s: a moving airborne plume is visible. Whether it is exhaust smoke or lifted road dust remains uncertain.,,
+132,0.792|3.833|6.750,2.375|4.375,64,sheet_13.jpg,3,light_source|reflection,light_source|reflection,retained,no,,"At 3.83 and 6.75 s, a directional orange specular streak directly below the flame is visible on the polished table.",
+133,0.792|3.833|6.750,3.875|4.000,64,sheet_13.jpg,4,light_source,light_source,retained,no,,"At 1.10 s and across the overview, the bright offshore reflection persists in the clean reference. The target contributes the separate localized patch on the beach.",
+134,0.792|3.833|6.750,2.625|4.000,64,sheet_13.jpg,5,steam,steam,retained,no,,,
+135,0.792|3.833|6.750,3.875|6.625,64,sheet_13.jpg,6,light_source,light_source,retained,no,,,
+136,0.792|3.833|6.750,0.000|7.875,64,sheet_13.jpg,7,light_source|reflection,light_source|reflection,retained,no,,,
+137,0.792|3.833|6.750,0.000|7.875,64,sheet_13.jpg,8,steam|shadow,steam|shadow,retained,no,,,수증기와 별개로 컵 오른쪽에 그림자가 보임.
+138,0.792|3.833|6.750,3.875|6.875,64,sheet_14.jpg,1,translucent|shadow,translucent|shadow,retained,no,,,
+139,0.792|3.833|6.750,0.375|6.625,64,sheet_14.jpg,2,shadow,shadow,retained,no,,,
+140,0.792|3.833|6.750,1.750|4.500,64,sheet_14.jpg,3,shadow|causal,shadow|causal,retained,no,,"In the early frame, a localized dust wake follows immediately behind the horse on the dirt track and is absent in the clean reference.",
+141,0.792|3.833|6.750,3.750|6.625,64,sheet_14.jpg,4,causal,causal,retained,no,3.750 and 6.625 s: vapor from the bowl persists in the reference. The falling material from the bottle is the target-dependent effect.,,
+142,0.792|3.833|6.750,3.875|5.375,64,sheet_14.jpg,5,steam|causal,steam|causal,retained,no,,,
+143,0.792|3.833|6.750,3.750|7.750,64,sheet_14.jpg,6,shadow,shadow|causal,changed,no,3.750 and 7.750 s: a narrow dust wake just behind the pickup differs from the exposed road at the same times in the reference.,,
+150,0.333|1.596|2.794,1.500|1.625,27,sheet_14.jpg,7,shadow,shadow,retained,no,,,16~50번에서 손 바로 아래 벽면이 국소적으로 어두워짐. 창밖의 식생 차이는 제외.
+151,0.333|1.600|2.801,0.000|2.500,27,sheet_14.jpg,8,translucent,translucent,retained,no,,,
+152,0.200|0.866|1.566,0.125|1.250,15,sheet_15.jpg,1,shadow,shadow,retained,no,,,
+157,0.234|1.170|2.072,1.000|1.250,20,sheet_15.jpg,2,translucent|shadow,translucent|shadow,retained,no,,,유리컵을 통과한 배경과 컵 오른쪽 탁자에 드리운 그림자가 함께 보임.
+158,0.171|0.856|1.542,0.500|0.875,15,sheet_15.jpg,3,translucent|shadow|reflection,translucent|shadow|reflection,retained,no,,,
+160,0.167|0.803|1.406,0.375|0.750,13,sheet_15.jpg,4,translucent,translucent,retained,no,,,
+161,0.267|1.368|2.403,0.375|2.625,23,sheet_15.jpg,5,shadow|causal,shadow|causal,retained,no,,By 1.37 s the ball has passed the small upright figure and the figure is tipped over. It remains upright in the reference at the same times.,
+162,0.300|1.468|2.569,0.500|1.500,25,sheet_15.jpg,6,shadow,shadow,retained,no,,,4~8번 공의 이동과 함께 탁자 위 어두운 그림자가 이동함.
+163,0.333|1.601|2.801,0.000|2.125,27,sheet_15.jpg,7,translucent,translucent,retained,no,,,35번 근처에서 투명 병을 통해 융단 무늬가 보이며 병 가장자리에서 달라짐. 별도 그림자는 보류.
+164,0.100|0.467|0.834,0.375|0.625,8,sheet_15.jpg,8,light_source,light_source,retained,no,,,11~14번에서 손에 든 광원이 노트북에 붉은 점을 투사하며 참조 영상에는 점이 없음.
+165,0.367|1.734|3.101,0.000|3.500,29,sheet_16.jpg,1,translucent|shadow,translucent|shadow,retained,no,,,
+168,0.133|0.600|1.034,0.500|0.875,10,sheet_16.jpg,2,translucent|reflection|shadow,translucent|reflection|shadow,retained,no,,,
+169,0.333|1.600|2.800,0.000|1.625,27,sheet_16.jpg,3,shadow|causal,shadow|causal,retained,no,,,
+170,0.333|1.600|2.800,0.250|1.625,27,sheet_16.jpg,4,shadow|causal,shadow|causal,retained,no,,,참조에도 있는 빈 유리컵의 투명도는 제외. 주전자 투영 그림자와 컵에 들어가는 액체는 유지.
+171,0.233|1.067|1.900,1.000|1.875,18,sheet_16.jpg,5,light_source,light_source,retained,no,,,
+172,0.234|1.104|1.974,0.250|1.125,19,sheet_16.jpg,6,reflection,reflection,retained,yes,,The cat is sometimes behind the mirror; a separate reflection is difficult to distinguish.,
+173,0.333|1.600|2.799,0.000|1.750,27,sheet_16.jpg,7,light_source|reflection,light_source|reflection,retained,no,,,
+174,0.400|1.900|3.366,1.500|2.000,32,sheet_16.jpg,8,light_source|reflection,light_source|reflection,retained,no,,,
+175,0.067|0.301|0.534,0.000|0.250,5,sheet_17.jpg,1,reflection,reflection,retained,no,,,
+176,0.333|1.600|2.800,0.125|2.500,27,sheet_17.jpg,2,translucent|shadow,translucent|shadow,retained,no,,,
+177,0.500|2.400|4.233,1.500|4.625,40,sheet_17.jpg,3,shadow,shadow,retained,no,,,
+178,0.167|0.799|1.399,0.750|1.000,14,sheet_17.jpg,4,shadow,shadow,retained,no,,,15~21번에서 움직이는 물체 아래 탁자 음영이 함께 이동함. 화면 속 스케이터는 참조에도 있음.
+180,0.333|1.599|2.798,1.500|2.375,27,sheet_17.jpg,5,no_explicit_after_effect,no_explicit_after_effect,retained,no,,,줄무늬 소품이 제거되어도 수전 아래와 세면대 주변의 기존 음영이 유지됨. 뚜렷한 대상 효과가 관찰되지 않음.
+181,0.134|0.705|1.242,0.375|0.750,12,sheet_17.jpg,6,no_explicit_after_effect,no_explicit_after_effect,retained,no,,,정지한 콘을 뺀 일곱 대응 프레임의 차량 표면에서 별도 콘 반사가 보이지 않음. 하단은 전경에 일부 가려짐.
+182,0.337|1.620|2.835,0.125|1.625,27,sheet_17.jpg,7,reflection,reflection,retained,yes,,Foreground partly covers the suspected car reflection.,차량 표면의 사람 반사 후보가 본체와 겹침.
+183,0.166|0.799|1.398,0.625|1.125,13,sheet_17.jpg,8,shadow|causal,shadow|causal,retained,no,,At 1.40 s the orange handle tips away after contact with the pole. The reference handle stays in place.,
+184,0.333|1.599|2.799,1.500|1.625,27,sheet_18.jpg,1,shadow|causal,shadow|causal,retained,no,,,
+185,0.133|0.700|1.233,0.625|1.250,12,sheet_18.jpg,2,shadow,shadow,retained,no,,,
+186,0.333|1.600|2.800,1.375|2.625,27,sheet_18.jpg,3,shadow,shadow,retained,no,,,
+187,0.200|0.933|1.667,0.000|1.000,16,sheet_18.jpg,4,shadow,shadow,retained,yes,,"The moving bright pool is evident, but association with a light carried by the person is uncertain.",
+188,0.200|0.967|1.700,0.750|1.875,16,sheet_18.jpg,5,shadow,shadow,retained,no,,"At 1.10 s and in the overview, the salient change outside the car is the dark shadow on ground and wall; bright highlights on the removed body are on the car itself.",
+189,0.200|0.967|1.700,0.625|1.500,16,sheet_18.jpg,6,shadow|light_source,shadow|light_source,retained,no,The prior 1.10 s frame catches the amber lamp on. In the current candidate frames the lamp is off. Keep Light Source based on the earlier paired frame.,At 1.10 s the amber indicator and a synchronized illuminated patch on the wall are both visible. The patch follows the lamp rather than depicting a separate reflected car.,
+190,0.200|0.967|1.700,0.875|1.875,16,sheet_18.jpg,7,shadow|reflection|light_source,shadow|reflection|light_source,retained,yes,,The vehicle has active headlights and changes lighting on the nearby ground and body of the parked car compared with the reference.,
+191,0.333|1.599|2.798,0.125|2.500,27,sheet_18.jpg,8,causal,causal,retained,yes,,,사용자 판독 Causal 유지. 벽 전체의 밝기 차이는 근거에서 제외.
+192,0.333|1.599|2.799,0.875|1.625,27,sheet_19.jpg,1,shadow|causal,shadow|causal,retained,no,,,
+300,0.267|1.267|2.267,0.875|2.500,22,sheet_19.jpg,2,steam|reflection,steam|reflection,retained,yes,,Ashtray reflection persists. A separate reflection of the stick or smoke is hard to establish.,
+301,0.633|3.067|5.400,0.875|3.500,51,sheet_19.jpg,3,light_source,light_source,retained,no,,,손전등의 빛이 바닥을 밝힘. 참조에도 보이는 원형 반사는 손전등 효과의 근거로 쓰지 않음.
+302,0.633|3.067|5.400,0.125|5.125,51,sheet_19.jpg,4,shadow,shadow,retained,no,,,이동하는 장난감 바로 아래 바닥의 접촉 그림자.
+303,0.633|3.067|5.401,1.500|3.375,51,sheet_19.jpg,5,reflection,reflection,retained,no,,,
+304,0.633|3.067|5.401,2.125|3.125,51,sheet_19.jpg,6,shadow|reflection,shadow|reflection,retained,no,,,
+305,0.333|1.600|2.800,0.000|1.625,27,sheet_19.jpg,7,shadow|causal,shadow|causal,retained,no,,,
+306,0.333|1.600|2.799,0.000|1.875,27,sheet_19.jpg,8,light_source|reflection,light_source|reflection,retained,no,,,
+307,0.400|1.900|3.366,1.500|2.625,32,sheet_20.jpg,1,light_source|reflection,light_source|reflection,retained,no,,,
+308,0.134|0.705|1.242,0.125|0.875,12,sheet_20.jpg,2,no_explicit_after_effect,no_explicit_after_effect,retained,no,,,정지한 콘을 뺀 일곱 대응 프레임의 차체와 창에 뚜렷한 콘 반사가 관찰되지 않음. 하단은 전경에 일부 가려짐.
+309,0.337|1.620|2.835,0.250|1.625,27,sheet_20.jpg,3,reflection,reflection,retained,yes,,Foreground partly covers the suspected car reflection.,
+310,0.333|1.600|2.800,0.000|1.750,27,sheet_20.jpg,4,shadow,shadow,retained,yes,,"Moving pool of light visible, but the light source itself cannot be confidently linked to the person.",
+311,0.200|0.967|1.700,0.875|1.875,16,sheet_20.jpg,5,shadow|light_source,shadow|light_source,retained,no,,At 1.10 s the amber indicator and its illuminated patch are visible. The repeated orange wall patch is illumination from the indicator.,
+312,0.333|1.667|2.933,0.500|1.750,28,sheet_20.jpg,6,shadow|causal,shadow|causal,retained,no,,At 1.67 s the black bin lid tips open beside the person and stays closed in the clean reference.,
+313,0.502|2.410|4.285,2.375|2.500,40,sheet_20.jpg,7,shadow,shadow,retained,no,,,
+314,0.233|1.100|1.933,0.375|1.875,18,sheet_20.jpg,8,shadow,shadow,retained,no,,,
+315,0.067|0.367|0.667,0.250|0.375,6,sheet_21.jpg,1,shadow,shadow,retained,no,Prior time near 0.1 of the clip is more informative than the two automatic selections for the bird shadow.,,
+316,0.167|0.767|1.367,0.125|1.000,13,sheet_21.jpg,2,shadow,shadow,retained,no,,,
+317,0.333|1.600|2.800,1.375|3.250,27,sheet_21.jpg,3,light_source,light_source,retained,no,,,
+318,0.333|1.601|2.801,0.000|2.625,27,sheet_21.jpg,4,translucent,translucent,retained,no,,,93~99번에서 투명 병을 통과해 융단 무늬가 보임. 두 영상에 공통인 전체 조도 변화는 제외.
+2000,0.333|1.667|2.933,0.500|1.750,28,sheet_21.jpg,5,shadow|causal,shadow|causal,retained,no,,At 1.67 s the black bin lid tips up while the person is next to it; the corresponding clean frame has it closed.,
+2001,0.167|0.800|1.400,0.375|1.250,14,sheet_21.jpg,6,shadow,shadow,retained,no,,,
+2003,0.267|1.267|2.267,0.000|2.625,22,sheet_21.jpg,7,reflection|causal,reflection|causal,retained,yes,,The sink interaction and specular signal are partly occluded.,전반적인 밝기 차이가 커 세면대 반사와 조작 효과 구별에 한계.
+2004,0.400|1.933|3.400,1.875|2.000,32,sheet_21.jpg,8,reflection|causal,reflection|causal,retained,no,,"At 1.10 and 1.93 s water falls from the tap onto the hand, while there is no corresponding stream in the reference.",
+2005,0.502|2.410|4.285,2.375|2.875,40,sheet_22.jpg,1,shadow,shadow,retained,no,,,
+2007,0.100|0.433|0.767,0.250|0.375,6,sheet_22.jpg,2,shadow,shadow,retained,no,,,2번에서 새 아래 작고 분리된 그림자 후보가 함께 나타남. 왼쪽 큰 나무 그림자는 참조에도 있음.
+2009,0.167|0.767|1.367,0.125|1.000,13,sheet_22.jpg,3,shadow,shadow,retained,no,,,
+2010,0.167|0.767|1.367,0.125|1.375,13,sheet_22.jpg,4,reflection,reflection,retained,no,,,
+2011,0.634|3.068|5.402,1.625|3.250,51,sheet_22.jpg,5,reflection,reflection,retained,no,,,
+2014,0.167|0.767|1.367,0.625|0.875,13,sheet_22.jpg,6,reflection|shadow,reflection|shadow,retained,no,,,
+2015,0.167|0.767|1.367,0.000|0.875,13,sheet_22.jpg,7,shadow,shadow,retained,no,,,
+2016,0.333|1.600|2.800,1.375|3.250,27,sheet_22.jpg,8,light_source,light_source,retained,no,,,
+2018,0.100|0.467|0.867,0.250|0.500,8,sheet_23.jpg,1,shadow,shadow,retained,no,,,
+2019,0.267|1.267|2.267,0.125|1.375,22,sheet_23.jpg,2,light_source,light_source,retained,no,,,
+2020,0.267|1.267|2.267,1.250|2.125,22,sheet_23.jpg,3,shadow|light_source,shadow|light_source,retained,yes,,Source of the illumination remains hard to distinguish from scene lighting.,정원 기존 조명과 대상 발광 여부를 분리하기 어려움.
+2021,0.167|0.767|1.367,0.500|1.125,13,sheet_23.jpg,4,reflection,reflection,retained,no,,,
